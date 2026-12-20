@@ -35,8 +35,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-*(Update `app.py` above if your entry script uses a different filename.)*
-
 ---
 
 ## The Math at a Glance
@@ -63,8 +61,6 @@ Seeing-Edges-Through-Maths/
 ├── requirements.txt     # Python dependencies
 └── README.md
 ```
-
-*(Feel free to adjust filenames to match your repo layout.)*
 
 ---
 
